@@ -1,0 +1,37 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  background-color: var(--primary-bg);
+  color: #ffff;
+}
+
+html{
+  overflow-x: hidden;
+}
+:root {
+  --primary-bg: #0E0E10;     /* Deep charcoal - elegant base */
+  --secondary-bg: #1A1B1E;   /* Slightly lighter gray for contrast */
+  --tertiary-bg: #2A2B31;    /* Muted cool gray for cards, hover, etc. */
+}
+
+.logo_text{
+background: conic-gradient(at top, #fb923c, #d97706); /* from-orange-400 → to-amber-600 */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.icon {
+    padding: 15px;
+    font-size: 20px;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    background-color: var(--secondary-bg);
+    cursor: pointer;
+}
